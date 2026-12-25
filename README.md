@@ -65,4 +65,4 @@ RED → GREEN → YELLOW → RED
 
 ## Circuit Diagram
 
-![Traffic Light Controller Circuit](traffic-light-controller.png)
+![Traffic Light Controller Circuit](traffic-light-controller.png.png)
