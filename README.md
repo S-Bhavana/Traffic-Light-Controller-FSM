@@ -65,5 +65,15 @@ RED → GREEN → YELLOW → RED
 
 ## Circuit Diagram
 
-
 ![Traffic Light Controller Circuit](traffic-light-controller.png.png)
+
+## Simulation Results
+
+### 1. RED State
+![RED State](red-state.png.png)
+
+### 2. GREEN State
+![GREEN State](green-state.png.png)
+
+### 3. YELLOW State
+![YELLOW State](yellow-state.png.png)
