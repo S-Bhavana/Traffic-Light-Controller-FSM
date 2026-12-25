@@ -62,3 +62,7 @@ RED → GREEN → YELLOW → RED
 - Designing state transition logic.
 - Implementing D flip-flops and combinational logic.
 - Testing sequential digital circuits.
+
+## Circuit Diagram
+
+![Traffic Light Controller Circuit](traffic-light-controller.png)
