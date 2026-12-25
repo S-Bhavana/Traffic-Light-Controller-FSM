@@ -78,9 +78,12 @@ RED → GREEN → YELLOW → RED
 ### 3. YELLOW State
 ![YELLOW State](yellow-state.png.png)
 
+```mermaid
 stateDiagram-v2
     [*] --> RED : Reset
 
     RED --> GREEN : Rising Clock Edge
     GREEN --> YELLOW : Rising Clock Edge
     YELLOW --> RED : Rising Clock Edge
+```
+  
