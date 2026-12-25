@@ -78,6 +78,9 @@ RED → GREEN → YELLOW → RED
 ### 3. YELLOW State
 ![YELLOW State](yellow-state.png.png)
 
+
+## FSM State Transition Diagram
+
 ```mermaid
 stateDiagram-v2
     [*] --> RED : Reset
